@@ -38,6 +38,7 @@ pipeline {
 post {
     always {
         echo 'These steps are always executed'
+        cleanWs()
         }
   success {
     echo 'The deployment has worked'

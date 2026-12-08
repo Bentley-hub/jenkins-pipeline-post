@@ -38,10 +38,11 @@ pipeline {
 post {
     always {
         echo 'These steps are always executed'
-        cleanWs()
         }
   success {
     echo 'The deployment has worked'
+    archiveArtifacts allowEmptyArchive: true, artifacts: 'shopping/*.jsp', followSymlinks: false
+    cleanWs()
   }
   failure {
     echo 'An error occurred'

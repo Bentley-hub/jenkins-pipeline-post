@@ -45,12 +45,12 @@ pipeline {
         echo 'An error has ocurred'
       }
  }
- Post {
-  success {echo 'The deployment has worked'
-    // One or more steps need to be included within each condition's block.
+post {
+  success {
+    echo 'The deployment has worked'
   }
-  failure {echo 'An error accoured'
-    // One or more steps need to be included within each condition's block.
+  failure {
+    echo 'An error occurred'
   }
 }
 
